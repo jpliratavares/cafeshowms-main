@@ -721,6 +721,7 @@ foreach ($products as $product) {
                   <option value="">Selecione...</option>
                   <option value="Aluguel de Máquina" <?= $currentProduct['category'] === 'Aluguel de Máquina' ? 'selected' : ''; ?>>Aluguel de Máquina</option>
                   <option value="Venda de Café" <?= $currentProduct['category'] === 'Venda de Café' ? 'selected' : ''; ?>>Venda de Café</option>
+                  <option value="Venda de Cappuccino" <?= $currentProduct['category'] === 'Venda de Cappuccino' ? 'selected' : ''; ?>>Venda de Cappuccino</option>
                   <option value="Variados" <?= $currentProduct['category'] === 'Variados' ? 'selected' : ''; ?>>Variados</option>
                 </select>
               </div>

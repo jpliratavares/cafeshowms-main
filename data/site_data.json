@@ -311,6 +311,66 @@
             "price": "",
             "whatsapp_message": "Olá! Gostaria de saber mais sobre o Lavazza – Tierra Selection",
             "highlight": false
+        },
+        {
+            "id": 1772205195520,
+            "name": "Campo Grande – Black",
+            "category": "Venda de Café",
+            "description": "Torra mais escura, corpo mais pesado, sabor marcante e menor acidez. Notas mais amargas e intensas, lembrando chocolate amargo e leve tostado. Ideal para quem gosta de café forte.",
+            "image": "assets\/produtos\/1772205174-c10b6092.jpg",
+            "price": "",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Campo Grande – Black",
+            "highlight": false
+        },
+        {
+            "id": 1772205241013,
+            "name": "Campo Grande – Blue",
+            "category": "Venda de Café",
+            "description": "Linha de cafés selecionados. Perfil mais aromático e delicado, acidez mais presente e maior complexidade. Pode trazer notas frutadas e doçura natural mais evidente. Indicado para métodos filtrados.",
+            "image": "assets\/produtos\/1772205229-e59dbf3f.webp",
+            "price": "",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Campo Grande – Blue.",
+            "highlight": false
+        },
+        {
+            "id": 1772205338297,
+            "name": "Campo Grande – Red",
+            "category": "Venda de Café",
+            "description": "Café de torra média, perfil tradicional brasileiro, equilibrado entre corpo e acidez. Notas clássicas de chocolate e leve caramelo. Bom para coado diário.",
+            "image": "assets\/produtos\/1772205326-2e1e6402.jpg",
+            "price": "",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Campo Grande – Red.",
+            "highlight": false
+        },
+        {
+            "id": 1772205619441,
+            "name": "Cappuccino Light – Café do Centro",
+            "category": "Venda de Cappuccino",
+            "description": "Versão com redução calórica. Perfil mais suave, menos açúcar, sabor equilibrado entre café e leite, com leve dulçor.",
+            "image": "assets\/produtos\/1772205607-2d656750.webp",
+            "price": "",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Cappuccino Light – Café do Centro.",
+            "highlight": false
+        },
+        {
+            "id": 1772205648832,
+            "name": "Cappuccino Tradicional – Café do Centro",
+            "category": "Venda de Cappuccino",
+            "description": "Mistura pronta com café solúvel, leite em pó e açúcar. Perfil cremoso, doce e confortável, focado em praticidade.",
+            "image": "assets\/produtos\/1772205833-368e3fe5.jpg",
+            "price": "",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Cappuccino Tradicional – Café do Centro.",
+            "highlight": false
+        },
+        {
+            "id": 1772205913077,
+            "name": "Café do Centro – Cappuccino (Sem Canela)",
+            "category": "Venda de Cappuccino",
+            "description": "Mistura pronta com café solúvel, leite em pó e açúcar, com predominância do sabor de chocolate. Perfil mais doce e cremoso, com menor amargor de café e sem presença de especiarias como canela. Ideal para quem prefere um cappuccino mais achocolatado e suave.",
+            "image": "assets\/produtos\/1772205895-7277ba0e.png",
+            "price": "",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Café do Centro – Cappuccino (Sem Canela).",
+            "highlight": false
         }
     ]
 }
