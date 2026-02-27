@@ -1,0 +1,316 @@
+{
+    "site": {
+        "name": "Café Show",
+        "headline": "Máquinas para aluguel ou compra e cafés especiais para seu negócio",
+        "description": "No Café Show você encontra Maquinass de café, insumos premium e atendimento completo para empresas, cafeterias e eventos.",
+        "contact": {
+            "phone": "(67) 3026-2223",
+            "email": "contato@cafeshow.com.br",
+            "whatsapp": "556730262223"
+        },
+        "address": {
+            "street": "Av. Mato Grosso, 1574",
+            "district": "Jardim dos Estados",
+            "city": "Campo Grande",
+            "state": "MS",
+            "zip": "79002-232"
+        },
+        "instagram_embed": "<!-- Elfsight Instagram Feed | Untitled Instagram Feed -->\r\n<script src=\"https:\/\/elfsightcdn.com\/platform.js\" async><\/script>\r\n<div class=\"elfsight-app-d0a075cd-c9eb-4647-ac7c-fae8c7df9f5c\" data-elfsight-app-lazy><\/div>"
+    },
+    "products": [
+        {
+            "id": 4,
+            "name": "Kalerm – KLM1602 PRO",
+            "category": "Maquinas",
+            "description": "Superautomática robusta, ideal para escritórios e empresas que exigem café de alta qualidade com preparo rápido e consistente.",
+            "image": "assets\/produtos\/15512309577529-3-300x300.jpg",
+            "price": "",
+            "whatsapp_message": "",
+            "highlight": false
+        },
+        {
+            "id": 5,
+            "name": "Gaggia Anima Panarello",
+            "category": "Maquinas",
+            "description": "Máquina confiável com vaporizador manual, perfeita para quem deseja espresso encorpado e controle no preparo do leite.",
+            "image": "assets\/produtos\/anima_pannarello_perfil-1-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Gaggia Anima Panarello.",
+            "highlight": true
+        },
+        {
+            "id": 6,
+            "name": "Spidem Trevi",
+            "category": "Maquinas",
+            "description": "Compacta e eficiente, oferece espresso consistente com operação simples, ideal para uso corporativo e ambientes menores.",
+            "image": "assets\/produtos\/78962574016904-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Spidem Trevi.",
+            "highlight": false
+        },
+        {
+            "id": 7,
+            "name": "Gaggia Cadorna Prestige",
+            "category": "Maquinas",
+            "description": "Top de linha com preparo automático de diversas bebidas, ideal para empresas que buscam experiência premium sem esforço.",
+            "image": "assets\/produtos\/cadorna_prestige_perfil_200617074016-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Gaggia Cadorna Prestige.",
+            "highlight": false
+        },
+        {
+            "id": 8,
+            "name": "Gaggia Magenta Plus",
+            "category": "Maquinas",
+            "description": "Design moderno com operação intuitiva, entrega espresso de alta qualidade com rapidez e confiabilidade.",
+            "image": "assets\/produtos\/magenta_frente-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Gaggia Magenta Plus.",
+            "highlight": false
+        },
+        {
+            "id": 9,
+            "name": "Gaggia Naviglio",
+            "category": "Maquinas",
+            "description": "Modelo confiável e durável, ideal para ambientes com uso frequente e necessidade de operação prática.",
+            "image": "assets\/produtos\/naviglio-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Gaggia Naviglio.",
+            "highlight": false
+        },
+        {
+            "id": 10,
+            "name": "Delonghi Magnifica",
+            "category": "Maquinas",
+            "description": "Clássica superautomática italiana, conhecida pela durabilidade e qualidade consistente no preparo do café.",
+            "image": "assets\/produtos\/magnificadelonghi_perfil-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Delonghi Magnifica.",
+            "highlight": false
+        },
+        {
+            "id": 11,
+            "name": "Máquina de Café Espresso Delonghi Ariete Diamante Automática com Moedor",
+            "category": "Maquinas",
+            "description": "Espresso automático com moedor integrado, garante frescor e praticidade em cada preparo.",
+            "image": "assets\/produtos\/00M14520BARBR_01-300x300.webp",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Máquina de Café Espresso Delonghi Ariete Diamante.",
+            "highlight": false
+        },
+        {
+            "id": 12,
+            "name": "Gaggia Anima Prestige",
+            "category": "Maquinas",
+            "description": "Sistema automático completo com preparo de bebidas com leite, ideal para ambientes exigentes.",
+            "image": "assets\/produtos\/anima_prestige_perfil_180713115608-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Gaggia Anima Prestige.",
+            "highlight": false
+        },
+        {
+            "id": 13,
+            "name": "Gaggia Besana",
+            "category": "Maquinas",
+            "description": "Compacta e funcional, perfeita para quem busca qualidade com excelente custo-benefício.",
+            "image": "assets\/produtos\/besana_perfil_fundo_branco-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Gaggia Besana.",
+            "highlight": false
+        },
+        {
+            "id": 14,
+            "name": "Kalerm – KLM1602 Preta",
+            "category": "Maquinas",
+            "description": "Superautomática confiável com design elegante, ideal para uso corporativo contínuo.",
+            "image": "assets\/produtos\/kalerm_blck-300x300.jpeg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Kalerm – KLM1602 Preta.",
+            "highlight": false
+        },
+        {
+            "id": 15,
+            "name": "Kalerm – KLM1602 Prata",
+            "category": "Maquinas",
+            "description": "Versão premium da linha Kalerm, combina eficiência operacional com estética sofisticada.",
+            "image": "assets\/produtos\/kalerm1602-300x300.jpeg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Kalerm – KLM1602 Prata.",
+            "highlight": false
+        },
+        {
+            "id": 16,
+            "name": "Máquina de Café Espresso Ariete 1397 Ametista 15bar Compacta",
+            "category": "Maquinas",
+            "description": "Compacta e eficiente, ideal para ambientes com espaço reduzido e demanda moderada.",
+            "image": "assets\/produtos\/IMG_3157_1-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Máquina de Café Espresso Ariete 1397 Ametista.",
+            "highlight": false
+        },
+        {
+            "id": 17,
+            "name": "Máquina de Café Espresso Manual Ariete 1380 Jade Metal 15bar Compacta",
+            "category": "Maquinas",
+            "description": "Espresso manual compacto com construção robusta, ideal para preparo artesanal com controle total.",
+            "image": "assets\/produtos\/00m138019arbr_01-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Máquina de Café Espresso Manual Ariete 1380.",
+            "highlight": false
+        },
+        {
+            "id": 18,
+            "name": "Philips EP1220",
+            "category": "Maquinas",
+            "description": "Superautomática confiável com moedor cerâmico, garantindo café fresco e consistente.",
+            "image": "assets\/produtos\/ep1220_7-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Philips EP1220.",
+            "highlight": false
+        },
+        {
+            "id": 19,
+            "name": "Gaggia Magenta Milk",
+            "category": "Maquinas",
+            "description": "Sistema automático com preparo de bebidas com leite, ideal para oferecer variedade com praticidade.",
+            "image": "assets\/produtos\/magenta_milk_frente-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Gaggia Magenta Milk.",
+            "highlight": false
+        },
+        {
+            "id": 20,
+            "name": "Saeco Profissional Royal Plus",
+            "category": "Maquinas",
+            "description": "Máquina profissional robusta, projetada para alto volume e operação contínua.",
+            "image": "assets\/produtos\/Royal-Plus-teste-300x300.webp",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Saeco Profissional Royal Plus.",
+            "highlight": false
+        },
+        {
+            "id": 21,
+            "name": "Saeco Profissional IperAutomática 220v",
+            "category": "Maquinas",
+            "description": "Modelo profissional de alto desempenho, ideal para empresas com grande fluxo de consumo.",
+            "image": "assets\/produtos\/iper-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Saeco Profissional IperAutomática 220v.",
+            "highlight": false
+        },
+        {
+            "id": 22,
+            "name": "Saeco Profissional Phedra Evo 220v",
+            "category": "Maquinas",
+            "description": "Sistema completo para preparo automático de bebidas, ideal para ambientes corporativos exigentes.",
+            "image": "assets\/produtos\/phedra_evo_nova_perfil-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Saeco Profissional Phedra Evo 220v.",
+            "highlight": false
+        },
+        {
+            "id": 23,
+            "name": "Máq de Café Profissional SE50 Saeco",
+            "category": "Maquinas",
+            "description": "Máquina profissional compacta com desempenho consistente e alta durabilidade.",
+            "image": "assets\/produtos\/se50_perfil-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Máq de Café Profissional SE50 Saeco.",
+            "highlight": false
+        },
+        {
+            "id": 24,
+            "name": "Bianchi Lei SA RY",
+            "category": "Maquinas",
+            "description": "Máquina vending profissional, ideal para operação autônoma e alto volume.",
+            "image": "assets\/produtos\/lei_sa_ry-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Bianchi Lei SA RY.",
+            "highlight": false
+        },
+        {
+            "id": 25,
+            "name": "Máquina de Café Bianchi Gaia Style",
+            "category": "Maquinas",
+            "description": "Equipamento profissional moderno, projetado para ambientes com alta demanda.",
+            "image": "assets\/produtos\/gaia_frente-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a Máquina de Café Bianchi Gaia Style.",
+            "highlight": false
+        },
+        {
+            "id": 26,
+            "name": "SaecoMagic M1",
+            "category": "Maquinas",
+            "description": "Máquina superautomática profissional com operação confiável e preparo rápido.",
+            "image": "assets\/produtos\/magic_m11-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a SaecoMagic M1.",
+            "highlight": false
+        },
+        {
+            "id": 27,
+            "name": "SaecoMagic M2 220v",
+            "category": "Maquinas",
+            "description": "Versão profissional com maior capacidade e desempenho para uso intensivo.",
+            "image": "assets\/produtos\/magic_m11-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre a SaecoMagic M2 220v.",
+            "highlight": false
+        },
+        {
+            "id": 28,
+            "name": "Moedor de café preto DAVVERO 127V",
+            "category": "Maquinas",
+            "description": "Moedor de alta precisão que garante moagem uniforme e extração perfeita do café.",
+            "image": "assets\/produtos\/41020001-41021001-1-300x300.png",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Moedor de café preto DAVVERO 127V.",
+            "highlight": false
+        },
+        {
+            "id": 29,
+            "name": "Kit 2 Unidades Copos De Parede Dupla 80ml",
+            "category": "Variados",
+            "description": "Copos térmicos com isolamento duplo, mantêm a temperatura e elevam a experiência do café.",
+            "image": "assets\/produtos\/copo_duplo.2_liso-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Kit 2 Unidades Copos De Parede Dupla 80ml.",
+            "highlight": false
+        },
+        {
+            "id": 30,
+            "name": "Moinho M50 – Saeco",
+            "category": "Maquinas",
+            "description": "Moedor profissional robusto, ideal para operações que exigem consistência e durabilidade.",
+            "image": "assets\/produtos\/moinho_m50-300x300.jpg",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Moinho M50 – Saeco.",
+            "highlight": false
+        },
+        {
+            "id": 31,
+            "name": "Ácido descalcificante",
+            "category": "Variados",
+            "description": "Produto essencial para manutenção, remove resíduos e preserva o desempenho da máquina.",
+            "image": "assets\/produtos\/acido-300x300.jpg",
+            "price": "",
+            "whatsapp_message": "",
+            "highlight": false
+        },
+        {
+            "id": 32,
+            "name": "Café do Centro - Barista",
+            "category": "Venda de Café",
+            "description": "Café de torra média, perfil equilibrado, com boa doçura natural e acidez moderada. Costuma ter corpo médio e finalização limpa. Pensado para preparo coado ou prensa, mas funciona bem em métodos manuais em geral.",
+            "image": "assets\/produtos\/1772203678-45370ede.png",
+            "price": "",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Café do Centro - Barista.",
+            "highlight": false
+        },
+        {
+            "id": 1772203819289,
+            "name": "Lavazza – Crema e Aroma",
+            "category": "Venda de Café",
+            "description": "Blend clássico da Lavazza com foco em crema espessa e corpo alto. Perfil mais intenso, com notas de chocolate amargo e leve toque terroso. Ideal para espresso, produz crema densa e sabor marcante.",
+            "image": "assets\/produtos\/1772203804-0fb6105f.jpg",
+            "price": "",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Lavazza – Crema e Aroma.",
+            "highlight": false
+        },
+        {
+            "id": 1772203987337,
+            "name": "Lavazza – Gold Selection",
+            "category": "Venda de Café",
+            "description": "Blend mais refinado, com presença maior de arábica. Perfil mais aromático, notas levemente adocicadas e chocolate ao leite, acidez suave e corpo médio. Mais equilibrado e menos agressivo que o Crema e Aroma.",
+            "image": "assets\/produtos\/1772203974-1b431b4a.webp",
+            "price": "",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Lavazza – Gold Selection",
+            "highlight": false
+        },
+        {
+            "id": 1772204078647,
+            "name": "Lavazza – Tierra Selection",
+            "category": "Venda de Café",
+            "description": "A linha Tierra da Lavazza é voltada para cafés de origem controlada e projetos sustentáveis. O Tierra Selection costuma ser um blend 100% arábica, com torra média, pensado para espresso equilibrado e aromático.",
+            "image": "assets\/produtos\/1772204068-e509f4d2.jpg",
+            "price": "",
+            "whatsapp_message": "Olá! Gostaria de saber mais sobre o Lavazza – Tierra Selection",
+            "highlight": false
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+# Configurações sensíveis
+.env.local
+.env.*.local
+
+# Sistema de lockout de login
+data/.lockout_*
+data/.security.log
+
+# Backup e arquivos temporários
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Dependências (se usar)
+vendor/
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
